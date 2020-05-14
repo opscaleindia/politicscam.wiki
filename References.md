@@ -2,3 +2,4 @@
 2. [Irom Sharmila gets only 90 votes](https://en.wikipedia.org/wiki/Irom_Chanu_Sharmila)
 3. [IPAC](https://www.indianpac.com/)
 4. [Case Study - Nitish Kumar, Bihar](https://www.news18.com/news/politics/how-ipac-made-it-click-for-nitish-kumar-in-bihar-1162279.html)
+5. [Prashant Kishore is street smart but not academically sound?])(https://theprint.in/politics/prashant-kishor-accused-of-plagiarism-taken-to-court-by-congress-strategist-sashwat-gautam/375538/)
